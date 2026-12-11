@@ -1,6 +1,12 @@
 # General CRM — local preparation copy
 
-Sanitized preparation copy of an existing personal CRM. This is not an approved evaluation workspace or a from-scratch project. Repository: https://github.com/MTZLabz/general-crm. No license has been assigned; permissive licensing remains a prerequisite for the supplied C3 criterion.
+Sanitized preparation copy of an existing personal CRM. This is not an approved evaluation workspace or a from-scratch project. Repository: https://github.com/MTZLabz/general-crm.
+
+## License
+
+The project code is licensed under the [MIT License](LICENSE). Copyright (c) 2026 Lucas Barros.
+
+Third-party geographical assets retain their original attribution and licensing: the Brazilian state boundaries and derived map paths are sourced from IBGE via [henriquemalvar/br-geojson](https://github.com/henriquemalvar/br-geojson), distributed under CC0. These assets are not relicensed by the project's MIT license.
 
 ## Run
 
@@ -24,7 +30,7 @@ Open http://127.0.0.1:4173. The application currently persists data in this brow
 
 ## Approval prerequisites
 
-Confirm personal ownership, sharing rights and project eligibility. The supplied C3 criterion requires a public, permissively licensed existing repository; verify rights before choosing a license or publishing. Link GitHub to Alignerr. Obtain Meridian approval and production access before beginning evaluation work.
+Lucas Barros has confirmed ownership of the project and authorized its publication under MIT. The repository is public and declares a permissive license, as required by the supplied C3 criterion; final acceptance remains subject to Meridian review. Link GitHub to Alignerr. Obtain Meridian approval and production access before beginning evaluation work.
 
 ## Database direction to confirm
 
