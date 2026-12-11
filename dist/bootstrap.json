@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "meta": {
+    "source": "Synthetic demonstration data",
+    "last_sale": "",
+    "stock_snapshot_date": null,
+    "stock_note": "Fictional inventory",
+    "rejected_leads": [],
+    "catalog_version": 1,
+    "crm_version": 1,
+    "customer_workflow_version": 1,
+    "removed_prospect_count": 0
+  },
+  "materials": [
+    {
+      "id": "demo-material",
+      "name": "Example component",
+      "unit": "un",
+      "pack_price": 20,
+      "pack_qty": 10,
+      "opening_qty": 100,
+      "loss_pct": 0,
+      "price_confirmed": true
+    }
+  ],
+  "products": [
+    {
+      "id": "demo-product",
+      "name": "Example assembled product",
+      "family": "General",
+      "price": 30,
+      "service_cost": 3,
+      "services": [
+        {
+          "id": "demo-service",
+          "name": "Assembly service",
+          "qty": 1,
+          "unit_cost": 3
+        }
+      ],
+      "opening_qty": 10,
+      "cost_complete": true
+    }
+  ],
+  "recipes": [
+    {
+      "id": "demo-recipe",
+      "product_id": "demo-product",
+      "material_id": "demo-material",
+      "qty": 2
+    }
+  ],
+  "sales": [],
+  "expenses": [],
+  "leads": [],
+  "movements": [],
+  "orders": []
+}
