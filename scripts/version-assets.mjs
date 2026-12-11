@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+const root=new URL('../dist/',import.meta.url);
+const files=fs.readdirSync(root).filter(f=>/\.(js|css)$/.test(f)).sort();
+const clean=s=>s.replace(/(\.js)\?v=[a-f0-9]+/g,'$1');
+const contents=files.map(name=>[name,clean(fs.readFileSync(new URL(name,root),'utf8'))]);
+const version=crypto.createHash('sha256').update(contents.map(([n,s])=>n+'\n'+s.replace(/\r\n/g,'\n')).join('\n')).digest('hex').slice(0,12);
+for(const [name,source] of contents)if(name.endsWith('.js'))fs.writeFileSync(new URL(name,root),source.replace(/(from\s+['"]\.\/[^'"]+\.js)(['"])/g,`$1?v=${version}$2`));
+const index=new URL('index.html',root);
+fs.writeFileSync(index,fs.readFileSync(index,'utf8').replace(/styles\.css(?:\?v=[a-f0-9]+)?/g,`styles.css?v=${version}`).replace(/src="app\.js(?:\?v=[a-f0-9]+)?"/g,`src="app.js?v=${version}"`));
+console.log(`Arquivos versionados: ${version}`);
